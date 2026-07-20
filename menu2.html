@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasty Tables </title>
+    <link rel="stylesheet" href="menu2.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Tasty Tables</h1>
+        <p>Experience the taste of authentic Indian cuisine!</p>
+    </header>
+
+    
+    <section class="menu-section">
+        <h2>Our Menu</h2>
+        
+        
+        <div class="category">
+            <h3>Veg Dishes</h3>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="aloogobi.jpg" alt=" Aloo Gobi">
+                    <h4>Aloo Gobi</h4>
+                    <p>Price: ₹100</p>
+                    <button onclick="addToCart('Aloo Gobi', 100)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Manchurian.jpg" alt=" Manchurian">
+                    <h4>Manchurian </h4>
+                    <p>Price: ₹90</p>
+                    <button onclick="addToCart('Manchurian', 90)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="chilli gobi.jpg" alt=" chilli Gobi">
+                    <h4>Chilli Gobi</h4>
+                    <p>Price: ₹100</p>
+                    <button onclick="addToCart('Chilli Gobi', 100)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Asian vegstir fry.jpg" alt="Asian vegstir fry">
+                    <h4>Asian vegstir fry</h4>
+                    <p>Price: ₹180</p>
+                    <button onclick="addToCart('Asian vegstir fry', 180)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Chilli paneer.jpg" alt="Chilli paneer">
+                    <h4>Chilli paneer</h4>
+                    <p>Price: ₹200</p>
+                    <button onclick="addToCart('Chilli paneer', 200)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Palak paneer.jpg" alt="Palak Paneer">
+                    <h4>Palak Paneer</h4>
+                    <p>Price: ₹250</p>
+                    <button onclick="addToCart('Palak Paneer', 250)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="category">
+            <h3>Beverages</h3>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="masala chai.jpg" alt="Masala Chai">
+                    <h4>Masala Chai</h4>
+                    <p>Price: ₹20</p>
+                    <button onclick="addToCart('Masala Chai', 20)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Mango lassi.jpg" alt="Mango Lassi">
+                    <h4>Mango Lassi</h4>
+                    <p>Price: ₹50</p>
+                    <button onclick="addToCart('Mango Lassi', 50)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Badam milk.jpg" alt="Badam milk">
+                    <h4>Badam milk</h4>
+                    <p>Price: ₹50</p>
+                    <button onclick="addToCart('Badam milk', 50)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="coconut water.jpg" alt="Coconut Water">
+                    <h4>Coconut Water</h4>
+                    <p>Price: ₹70</p>
+                    <button onclick="addToCart('Coconut Water', 70)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="category">
+            <h3>Non-Veg Dishes</h3>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="Tandoori_chicken.jpg" alt="Tandoori Chicken">
+                    <h4>Tandoori Chicken</h4>
+                    <p>Price: ₹190</p>
+                    <button onclick="addToCart('Tandoori Chicken', 190)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="butter chicken.jpg" alt="butter chicken">
+                    <h4>Butter Chicken</h4>
+                    <p>Price: ₹200</p>
+                    <button onclick="addToCart('butter chicken', 200)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Chicken_masala.jpg" alt="Chicken_masala">
+                    <h4>Chicken masala</h4>
+                    <p>Price: ₹350</p>
+                    <button onclick="addToCart('Chicken_masala', 350)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Meatball_kofta.jpg" alt="Meatball_kofta">
+                    <h4>Meatball kofta</h4>
+                    <p>Price: ₹350</p>
+                    <button onclick="addToCart('Meatball_kofta', 350)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Chicken hakka noodles.jpg" alt="Chicken hakka noodles">
+                    <h4>Chicken hakka noodles</h4>
+                    <p>Price: ₹30</p>
+                    <button onclick="addToCart('Chicken hakka noodles', 30)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="category">
+            <h3>Fast Food</h3>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="Pani puri.jpg" alt="Pani puri">
+                    <h4>Pani puri</h4>
+                    <p>Price: ₹30</p>
+                    <button onclick="addToCart('Pani puri', 30)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Raj kachori.jpg" alt="Raj kachori">
+                    <h4>Raj kachori</h4>
+                    <p>Price: ₹30</p>
+                    <button onclick="addToCart('Raj kachori', 30)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Pav Bhaji.jpg" alt="Pav Bhaji">
+                    <h4>Pav Bhaji</h4>
+                    <p>Price: ₹120</p>
+                    <button onclick="addToCart('Pav Bhaji', 120)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Cheese grilled sandwich.jpg" alt="Cheese grilled sandwich">
+                    <h4>Cheese grilled sandwich</h4>
+                    <p>Price: ₹120</p>
+                    <button onclick="addToCart('Cheese grilled sandwich', 120)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Crispy samosa.jpg" alt="Samosa">
+                    <h4>Samosa</h4>
+                    <p>Price: ₹30</p>
+                    <button onclick="addToCart('Samosa', 30)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="masala pav.jpg" alt="Vada Pav">
+                    <h4>Vada Pav</h4>
+                    <p>Price: ₹50</p>
+                    <button onclick="addToCart('Vada Pav', 50)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+    
+        <div class="category">
+            <h3>Desserts</h3>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="gulab jamun.jpg" alt="Gulab Jamun">
+                    <h4>Gulab Jamun</h4>
+                    <p>Price: ₹70</p>
+                    <button onclick="addToCart('Gulab Jamun', 70)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Rasgulla.jpg" alt="Rasgulla">
+                    <h4>Rasgulla</h4>
+                    <p>Price: ₹70</p>
+                    <button onclick="addToCart('Rasgulla', 70)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Kaju katli.jpg" alt="Kaju katli">
+                    <h4>Kaju katli</h4>
+                    <p>Price: ₹70</p>
+                    <button onclick="addToCart('Kaju katli', 70)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Rasmalai.jpg" alt="Rasmalai">
+                    <h4>Rasmalai</h4>
+                    <p>Price: ₹80</p>
+                    <button onclick="addToCart('Rasmalai', 80)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Sahi Tukda With Rabdi.jpg" alt=" Sahi Tukda With Rabdi">
+                    <h4>Sahi Tukda With Rabdi</h4>
+                    <p>Price: ₹120</p>
+                    <button onclick="addToCart(' Sahi Tukda With Rabdi ', 120)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Jalebi.jpg" alt="Jalebi">
+                    <h4>Jalebi</h4>
+                    <p>Price: ₹50</p>
+                    <button onclick="addToCart('Jalebi', 50)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Thandai Kulfi.jpg" alt="Thandai Kulfi">
+                    <h4>Thandai Kulfi</h4>
+                    <p>Price: ₹120</p>
+                    <button onclick="addToCart('Thandai Kulfi', 120)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="category">
+            <h3>Special Healthy Food</h3>
+            <div class="menu">
+                <div class="menu-item">
+                    <img src="Green salad.jpg" alt="Green salad">
+                    <h4>Green salad</h4>
+                    <p>Price: ₹220</p>
+                    <button onclick="addToCart('Green salad', 220)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Quinoa Bowl.jpg" alt="Quinoa Bowl">
+                    <h4>Quinoa Bowl</h4>
+                    <p>Price: ₹250</p>
+                    <button onclick="addToCart('Quinoa Bowl', 250)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Fruit salad.jpg" alt="Fruit Salad">
+                    <h4>Fruit Salad</h4>
+                    <p>Price: ₹150</p>
+                    <button onclick="addToCart('Fruit Salad', 150)">Add to Cart</button>
+                </div>
+                <div class="menu-item">
+                    <img src="Green Smoothie.jpg" alt="Green Smoothie">
+                    <h4>Green Smoothie</h4>
+                    <p>Price: ₹180</p>
+                    <button onclick="addToCart('Green Smoothie', 180)">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="cart-section">
+        <h2>Your Cart</h2>
+        <div id="cartItems"></div>
+        <h3>Total Price: ₹<span id="totalPrice">0</span></h3>
+        <button onclick="clearCart()">Clear Cart</button>
+    </section>
+
+    <footer>
+        <p>Visit us for an unforgettable experience of Indian and street food delights!</p>
+    </footer>
+
+    <script>
+        let cart = [];
+
+        function addToCart(itemName, itemPrice) {
+            cart.push({ name: itemName, price: itemPrice });
+            updateCartDisplay();
+            alert({itemName} has been added to your cart!);
+        }
+
+        function updateCartDisplay() {
+            const cartItemsContainer = document.getElementById('cartItems');
+            const totalPriceContainer = document.getElementById('totalPrice');
+
+            // Clear previous cart display
+            cartItemsContainer.innerHTML = '';
+            let totalPrice = 0;
+
+            cart.forEach(item => {
+                cartItemsContainer.innerHTML += <p>${item.name} - ₹${item.price}</p>;
+                totalPrice += item.price;
+            });
+
+            totalPriceContainer.textContent = totalPrice;
+        }
+
+        function clearCart() {
+            cart = [];
+            updateCartDisplay();
+            alert('Cart has been cleared!');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+p {
+   color: aquamarine;
+   background-color: cadetblue;
+   font-size: 67px;
+}
+
+#vbn {
+    color: beige;
+    background-color: aqua;
+    font-size: 45px;
+
+}
+.ty {
+    color: aquamarine;
+    background-color:white;
+}
+p.ty 
+{
+    color: rgb(255, 223, 127);
+
+}
+img{
+    size: 400000px;
+}

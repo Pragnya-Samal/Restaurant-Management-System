@@ -1,0 +1,31 @@
+div {
+    font-size: 40px;
+}
+.abc {
+
+    border-style:solid;
+    border-color: aquamarine;
+    border-width: 10px;
+}
+.a{
+    background-color: red;
+    border-left: solid 5px blue;
+}
+.b{
+    background-color:green;
+    border-right: solid 5px blue;
+}
+.c{
+    background-color: red;
+    border-bottom: solid 5px blue;
+    border-top: solid 5px blue;
+}
+.e{
+    background-color: red;
+    border-left: solid 5px blue;
+    border-top: solid 5px gold;
+    border-bottom: solid 5px palevioletred;
+    border-right: solid 5px green;
+    border-radius: 100px;
+    box-sizing:content-box;
+}

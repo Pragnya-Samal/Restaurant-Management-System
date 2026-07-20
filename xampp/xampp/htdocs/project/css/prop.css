@@ -1,0 +1,24 @@
+.abc{
+    color: beige;
+    background-color: aquamarine;
+    font-family:"sofia" , sans-serif;
+    font-size: 40px;
+    font-weight: 300;
+    font-style: italic;
+}
+.a {
+    color: cadetblue;
+    background-color: brown;
+    font-size: 40px;
+    font-weight: 300;
+    text-decoration:underline;
+}
+.b {
+    text-align: left;
+}
+.c {
+    text-align: right;
+}
+.you {
+    line-height: 40px;
+}

@@ -1,0 +1,13 @@
+h1 {
+    color: rgb(240, 250, 240); 
+    background-color: yellow; 
+    font-size: 24px;
+}
+p {
+    color: red; 
+    background-color: skyblue; 
+    font-size: 14px;
+}
+.cbn {
+    color: chartreuse;
+}

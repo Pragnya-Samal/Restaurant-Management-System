@@ -1,0 +1,26 @@
+div {
+    border: solid 2px red;
+}
+p {
+    border: solid 3px blue;
+}
+.a{
+    margin: 10px 400px 30px 40px;
+}
+.b{
+    margin-left: 50px;
+    margin-right: 80px;
+}
+.c{
+    margin-top: 77px;
+    margin-bottom: 89px;
+}
+.d{
+    height: 40px;
+}
+.e{
+    width: 60px;
+}
+* {
+    box-sizing: border-box;
+}
